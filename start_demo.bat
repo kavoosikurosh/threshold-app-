@@ -5,7 +5,7 @@ rem Close both windows to stop. The https link changes every time.
 setlocal
 cd /d "%~dp0"
 
-rem --- find Python: venv inside the repo (teammates), or Kurosh's threshold_env next to it
+rem --- find Python: venv inside the repo, or threshold_env next to it
 set "PY="
 if exist "venv\Scripts\python.exe" set "PY=%~dp0venv\Scripts\python.exe"
 if not defined PY if exist "..\threshold_env\Scripts\python.exe" set "PY=%~dp0..\threshold_env\Scripts\python.exe"

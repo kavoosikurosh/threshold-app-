@@ -36,8 +36,8 @@ eval_out/
 home_photos/
 home_labeled/
 test_photos/
-test_arya/
-tune_arya/
+test_house2/
+tune_photos/
 *.zip
 *.log
 

@@ -9,15 +9,9 @@ home checklist. It is built for older adults living alone, especially in rural N
 
 Threshold can miss things. It is not a replacement for a professional home safety assessment.
 
-## Team
+## About
 
-Congressional App Challenge 2026, New Hampshire's 2nd district (NH-02).
-
-| Name | Role |
-|---|---|
-| Kurosh Kavoosi | Machine learning, dataset, hazard detector |
-| Prithvi Gupta | Rules engine (FastAPI backend) |
-| Arya Somasundaram | Frontend design |
+Built by Kurosh Kavoosi for the Congressional App Challenge 2026, New Hampshire's 2nd district (NH-02).
 
 ## How it works
 
@@ -43,7 +37,7 @@ Congressional App Challenge 2026, New Hampshire's 2nd district (NH-02).
 
 ## Results on held-out photos
 
-We tested on 4 photos from a teammate's home that were never used for training or tuning.
+We tested on 4 photos from a home that were never used for training or tuning.
 We labeled 16 hazards in them by hand (10 clutter, 4 cords, 1 rug, 1 raised threshold). A
 hazard counts as found when the app puts a box of the right class on it (overlap of at
 least 30%).
@@ -143,4 +137,4 @@ GNU Affero General Public License v3.0 (AGPL-3.0), see [LICENSE](LICENSE). We us
 because Threshold depends on Ultralytics YOLO, which is licensed under AGPL-3.0. The other
 libraries above have their own licenses.
 
-Copyright (C) 2026 Kurosh Kavoosi, Prithvi Gupta, Arya Somasundaram.
+Copyright (C) 2026 Kurosh Kavoosi.
