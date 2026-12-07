@@ -14,7 +14,7 @@ cutoffs are tuned for recall (see tune_dino.py in the project root).
 """
 
 # ============ SETTINGS - SAFE TO TUNE ============
-# Tuned on two houses (test_photos + tune_arya) with tune_dino.py, Oct 3.
+# Tuned on two houses (test_photos + tune_photos) with tune_dino.py, Oct 3.
 #   model:     "dino-base", "dino-tiny" or "yolo"
 #   prompts:   phrases Grounding DINO looks for (one DINO pass per class)
 #   possible:  lowest confidence kept, as "possible hazard"

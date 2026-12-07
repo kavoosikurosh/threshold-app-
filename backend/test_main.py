@@ -619,7 +619,7 @@ def test_root_sends_people_to_welcome_or_home():
 
 
 def test_all_pages_are_served():
-    """[merge-v2] Arya's pages + the shared script, from the one server."""
+    """[merge-v2] The app pages + the shared script, from the one server."""
     for page in ["welcome.html", "home.html", "camera.html", "report.html", "static/threshold.js"]:
         r = client.get("/" + page)
         assert r.status_code == 200, page
